@@ -357,6 +357,7 @@ img { max-width: 100%; display: block; }
   gap: .75rem;
   transition: border-color .25s, transform .2s;
 }
+.project-full { grid-column: 1 / -1; }
 .project:hover { border-color: var(--accent); transform: translateY(-3px); }
 
 .project-meta {
