@@ -171,6 +171,7 @@ img { max-width: 100%; display: block; }
 .disc-eng  { background: var(--eng-lt);  color: var(--eng); }
 .disc-data { background: var(--data-lt); color: var(--data); }
 .disc-mkt  { background: var(--mkt-lt);  color: var(--mkt); }
+.disc-ai   { background: var(--accent-lt); color: var(--accent); }
 
 .hero-actions {
   display: flex;
@@ -198,6 +199,13 @@ img { max-width: 100%; display: block; }
   transition: border-color .2s, transform .15s;
 }
 .btn-ghost:hover { border-color: var(--accent); transform: translateY(-1px); opacity: 1; }
+.hero-crosslink {
+  margin-top: 1.5rem;
+  font-size: 13.5px;
+  color: var(--subtle);
+  animation: fadeUp .6s .45s ease both;
+}
+.hero-crosslink a { color: var(--accent); font-weight: 500; }
 
 /* Hero image */
 .hero-image-wrap {
@@ -312,6 +320,10 @@ img { max-width: 100%; display: block; }
   letter-spacing: -.5px;
   line-height: 1.15;
 }
+
+/* ── ABOUT ── */
+.about-text { max-width: 640px; display: flex; flex-direction: column; gap: 1rem; }
+.about-text p { font-size: 16px; color: var(--muted); line-height: 1.8; }
 
 /* ── PROJECTS ── */
 .project-wide {
@@ -483,6 +495,15 @@ img { max-width: 100%; display: block; }
 .service-icon-mkt  { background: var(--mkt-lt);  color: var(--mkt); }
 .service-icon-comm { background: var(--border-lt); color: var(--muted); }
 .service-icon-ai   { background: var(--accent-lt); color: var(--accent); }
+.mkt-callout {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--r-md);
+  font-size: 14px;
+  color: var(--muted);
+}
+.mkt-callout a { color: var(--accent); font-weight: 500; }
 .service-card-wide { grid-column: 1 / -1; flex-direction: row; align-items: flex-start; gap: 1.5rem; }
 .service-title {
   font-family: var(--font-display);
@@ -542,6 +563,7 @@ img { max-width: 100%; display: block; }
 .skill-block-eng  { background: var(--eng-lt); }
 .skill-block-data { background: var(--data-lt); }
 .skill-block-mkt  { background: var(--mkt-lt); }
+.skill-block-ai   { background: var(--accent-lt); }
 .skill-block-icon {
   font-size: 26px;
   margin-bottom: 12px;
